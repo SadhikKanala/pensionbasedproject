@@ -1,0 +1,36 @@
+.account{margin-left:auto;display:flex;align-items:center;gap:16px}
+.account small{max-width:145px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.account button{background:transparent;border:1px solid #ffffff55;min-height:36px;padding:6px 12px}
+.access{display:grid;grid-template-columns:45% 55%;min-height:100svh;background:#fcfdfb}
+.welcome{position:relative;isolation:isolate;overflow:hidden;background:linear-gradient(160deg,#0b3c36 3%,#176356 43%,#80b5a0 74%,#fcdfa4);padding:clamp(32px,5vw,96px);color:#f5fcf5}
+.welcome h1{font:normal clamp(46px,5.2vw,88px)/1.03 Georgia,serif;letter-spacing:-.045em;margin-top:clamp(48px,11vh,145px)}
+.landscape{position:absolute;inset:auto 0 0;height:50%;z-index:-1;overflow:hidden}
+.landscape div{position:absolute}
+.sun{top:6%;right:16%;width:min(30%,18vh);aspect-ratio:1;border-radius:50%;background:#ffdf9b;box-shadow:0 0 65px #ffd99352}
+.ridge,.hill,.shore{width:130%;height:70%;border-radius:50%}
+.ridge{top:36%;right:-35%;background:#559588;transform:rotate(-13deg)}
+.hill{top:33%;left:-55%;background:#226c5e;transform:rotate(15deg)}
+.water{inset:54% 0 0;background:repeating-linear-gradient(0deg,transparent 0 11px,#effbea18 11px 12px),linear-gradient(165deg,#a1c9af,#31776c)}
+.shore{top:77%;left:-46%;transform:rotate(13deg);background:#0c413a}
+.authPanel{padding:48px 8%;display:grid;place-items:center}
+.authPanel form{width:min(100%,400px);gap:20px}
+.authPanel h2{font-size:clamp(32px,3.2vw,43px);font-weight:600;margin:0 0 10px}
+.authPanel input,.authPanel .primary{min-height:49px;font-size:16px}
+.authPanel label{gap:8px}
+.passwordField{position:relative}
+.passwordField input{padding-right:48px}
+.passwordField button{position:absolute;top:2px;right:8px;color:var(--muted)}
+.authPanel p{margin:0}
+.switch,.training{text-align:center}
+.switch button{display:inline;color:var(--green);padding:0;background:none;min-height:unset;text-decoration:underline;text-underline-offset:4px}
+.training{border-top:1px solid var(--line);padding-top:18px}
+@media(max-width:740px){
+  .access{display:block}
+  .welcome{padding:20px 7% 28px}
+  .welcome h1{font-size:32px;margin-top:20px}
+  .landscape{height:100%;left:48%;mask-image:linear-gradient(90deg,transparent,black 30%)}
+  .authPanel{padding:32px 7%}
+  .top{flex-wrap:wrap;height:auto;row-gap:8px;padding-top:12px}
+  .top nav{order:3;width:100%}
+  .account small{display:none}
+}
